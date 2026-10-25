@@ -1,0 +1,41 @@
+# Every lecture's demo.sh runs the commands the lecture teaches and checks the results.
+# CI runs all of them on Linux and on Windows (Git Bash), so the course works where learners work.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  shellcheck:
+    name: ShellCheck
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # ShellCheck is preinstalled on GitHub's Ubuntu runners. -x follows the "source" of lib/demo.sh.
+      - run: shellcheck -x run-all.sh lib/demo.sh lectures/*/demo.sh
+
+  demos:
+    name: Demos (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    defaults:
+      run:
+        shell: bash # Git Bash on Windows
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: git --version
+      - run: bash run-all.sh

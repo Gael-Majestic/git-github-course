@@ -1,0 +1,48 @@
+# Git and GitHub
+
+[![CI](https://github.com/Gael-Majestic/git-github-course/actions/workflows/ci.yml/badge.svg)](https://github.com/Gael-Majestic/git-github-course/actions/workflows/ci.yml)
+
+A practical course on version control with **Git** and collaboration on **GitHub**, from your first commit
+to pull requests, rebasing, recovering from mistakes, and how Git works inside. Every idea is explained with
+diagrams of what happens to your files and history, and every lecture has a **`demo.sh`** that runs the
+commands it teaches in a throwaway sandbox repository and checks the result, so you can watch Git work
+step by step.
+
+## Syllabus
+
+| # | Lecture | Key ideas |
+|---|---|---|
+
+## How to use this course
+
+1. Install Git from [git-scm.com](https://git-scm.com/downloads) (on Windows this includes **Git Bash**,
+   the terminal used in this course). Check with `git --version`.
+2. Read a lecture, then run its demo and read the output next to the text:
+
+   ```bash
+   bash lectures/01-why-version-control/demo.sh
+   bash run-all.sh                     # every demo, in order
+   ```
+
+3. Then do the exercises **in a practice repository of your own** (`mkdir practice && cd practice && git init`).
+   Git is learned with the fingers: type the commands.
+
+The demos are safe: each one works in a temporary folder and points Git's settings there too, so they never
+touch your own configuration or repositories, and they delete everything when they finish.
+
+All demos run automatically on Linux and Windows on every change (see the CI badge), and the scripts are
+checked with ShellCheck.
+
+## Official documentation
+
+- [Pro Git](https://git-scm.com/book/en/v2), the free official book by Scott Chacon and Ben Straub
+- [Git reference manual](https://git-scm.com/docs)
+- [GitHub Docs](https://docs.github.com/en) and [GitHub Skills](https://skills.github.com/) (interactive courses)
+
+## How this was built
+
+Prepared with the help of Claude Code (Anthropic); reviewed and run by me.
+
+## Licence
+
+[MIT](LICENSE) © 2026 Kalala Gaël Kapia
