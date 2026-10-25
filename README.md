@@ -12,6 +12,7 @@ step by step.
 
 | # | Lecture | Key ideas |
 |---|---|---|
+| 1 | [Why version control, and setting up Git](lectures/01-why-version-control/README.md) | what version control solves, Git vs GitHub, snapshots, configuration levels, a private commit e-mail |
 
 ## How to use this course
 
