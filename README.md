@@ -17,6 +17,7 @@ step by step.
 | 3 | [Exploring history](lectures/03-exploring-history/README.md) | the commit chain, `HEAD~n`, `git log` filters, `git show`, every kind of `git diff`, `git blame`, `git log -S` |
 | 4 | [Undoing things](lectures/04-undoing-things/README.md) | `restore`, `--amend`, `revert` vs `reset`, `--soft`/`--mixed`/`--hard` pictured, the reflog safety net, the golden rule |
 | 5 | [Branches and merging](lectures/05-branches-and-merging/README.md) | a branch as a label, `HEAD`, `switch`, fast-forward vs three-way merges, `log --graph`, detached HEAD |
+| 6 | [Merge conflicts](lectures/06-merge-conflicts/README.md) | why they happen, reading conflict markers, resolve-add-commit, `merge --abort`, `--ours`/`--theirs`, preventing conflicts |
 
 ## How to use this course
 
