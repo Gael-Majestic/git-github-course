@@ -19,6 +19,7 @@ step by step.
 | 5 | [Branches and merging](lectures/05-branches-and-merging/README.md) | a branch as a label, `HEAD`, `switch`, fast-forward vs three-way merges, `log --graph`, detached HEAD |
 | 6 | [Merge conflicts](lectures/06-merge-conflicts/README.md) | why they happen, reading conflict markers, resolve-add-commit, `merge --abort`, `--ours`/`--theirs`, preventing conflicts |
 | 7 | [Remotes and GitHub](lectures/07-remotes-and-github/README.md) | `origin` and `origin/main`, clone, fetch vs pull vs push, ahead/behind, the rejected push, HTTPS and SSH authentication |
+| 8 | [Collaborating on GitHub](lectures/08-collaborating-on-github/README.md) | GitHub flow, pull requests and code review, issues, forks and `upstream`, merge vs squash vs rebase, branch protection |
 
 ## How to use this course
 
