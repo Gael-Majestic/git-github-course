@@ -18,6 +18,7 @@ step by step.
 | 4 | [Undoing things](lectures/04-undoing-things/README.md) | `restore`, `--amend`, `revert` vs `reset`, `--soft`/`--mixed`/`--hard` pictured, the reflog safety net, the golden rule |
 | 5 | [Branches and merging](lectures/05-branches-and-merging/README.md) | a branch as a label, `HEAD`, `switch`, fast-forward vs three-way merges, `log --graph`, detached HEAD |
 | 6 | [Merge conflicts](lectures/06-merge-conflicts/README.md) | why they happen, reading conflict markers, resolve-add-commit, `merge --abort`, `--ours`/`--theirs`, preventing conflicts |
+| 7 | [Remotes and GitHub](lectures/07-remotes-and-github/README.md) | `origin` and `origin/main`, clone, fetch vs pull vs push, ahead/behind, the rejected push, HTTPS and SSH authentication |
 
 ## How to use this course
 
