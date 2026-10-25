@@ -15,6 +15,7 @@ step by step.
 | 1 | [Why version control, and setting up Git](lectures/01-why-version-control/README.md) | what version control solves, Git vs GitHub, snapshots, configuration levels, a private commit e-mail |
 | 2 | [Your first repository](lectures/02-first-repository/README.md) | the three areas (working folder, staging area, repository), file life cycle, `git status`, commit messages, `.gitignore` |
 | 3 | [Exploring history](lectures/03-exploring-history/README.md) | the commit chain, `HEAD~n`, `git log` filters, `git show`, every kind of `git diff`, `git blame`, `git log -S` |
+| 4 | [Undoing things](lectures/04-undoing-things/README.md) | `restore`, `--amend`, `revert` vs `reset`, `--soft`/`--mixed`/`--hard` pictured, the reflog safety net, the golden rule |
 
 ## How to use this course
 
