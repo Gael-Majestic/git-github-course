@@ -13,6 +13,7 @@ step by step.
 | # | Lecture | Key ideas |
 |---|---|---|
 | 1 | [Why version control, and setting up Git](lectures/01-why-version-control/README.md) | what version control solves, Git vs GitHub, snapshots, configuration levels, a private commit e-mail |
+| 2 | [Your first repository](lectures/02-first-repository/README.md) | the three areas (working folder, staging area, repository), file life cycle, `git status`, commit messages, `.gitignore` |
 
 ## How to use this course
 
