@@ -21,6 +21,7 @@ step by step.
 | 7 | [Remotes and GitHub](lectures/07-remotes-and-github/README.md) | `origin` and `origin/main`, clone, fetch vs pull vs push, ahead/behind, the rejected push, HTTPS and SSH authentication |
 | 8 | [Collaborating on GitHub](lectures/08-collaborating-on-github/README.md) | GitHub flow, pull requests and code review, issues, forks and `upstream`, merge vs squash vs rebase, branch protection |
 | 9 | [Rebase, stash, cherry-pick and tags](lectures/09-rebase-stash-cherry-pick-and-tags/README.md) | stash, rebase vs merge, rebase conflicts, interactive rebase, `--force-with-lease`, cherry-pick, tags and semantic versioning |
+| 10 | [Git internals and good practice](lectures/10-internals-and-good-practice/README.md) | blobs, trees, commits and hashes, refs as files, `git bisect`, secrets in history, large files, line endings, a cheat sheet |
 
 ## How to use this course
 
