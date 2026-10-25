@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Lecture 2 demo: the three areas and the life cycle of a file, checked with git status.
-# shellcheck source=../../lib/demo.sh
+# shellcheck source=lib/demo.sh
 source "$(dirname "$0")/../../lib/demo.sh"
 
 short_status() { git status --short; } # one line per file: XY name (X = staged, Y = working folder)

@@ -47,13 +47,13 @@ fail() {
 # run <command line>: print it like a terminal prompt, then run it (pipes and quotes allowed)
 run() {
   printf '\033[36m$ %s\033[0m\n' "$*"
-  eval "$@" 2>&1 | sed 's/^/  /'
+  eval "$*" 2>&1 | sed 's/^/  /'
 }
 
 # run_fails <command line>: like run, for a command the lecture EXPECTS to fail (e.g. a merge conflict)
 run_fails() {
   printf '\033[36m$ %s\033[0m\n' "$*"
-  if eval "$@" >"$SANDBOX/.out" 2>&1; then
+  if eval "$*" >"$SANDBOX/.out" 2>&1; then
     sed 's/^/  /' "$SANDBOX/.out"
     fail "expected this command to fail: $*"
   fi
@@ -84,7 +84,7 @@ assert_fails() { # <description> <command...>
 # new_repo <name>: create an empty repository in the sandbox and cd into it
 new_repo() {
   mkdir -p "$SANDBOX/$1"
-  cd "$SANDBOX/$1"
+  cd "$SANDBOX/$1" || exit 1
   git init -q
 }
 

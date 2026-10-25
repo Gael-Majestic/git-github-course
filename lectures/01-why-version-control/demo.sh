@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Lecture 1 demo: configuring Git, configuration levels, and what a repository is.
 # Everything happens in a temporary sandbox; your own Git settings are never touched.
-# shellcheck source=../../lib/demo.sh
+# shellcheck source=lib/demo.sh
 source "$(dirname "$0")/../../lib/demo.sh"
 
 step "Which Git is installed?"
@@ -26,10 +26,10 @@ step "A local setting overrides the global one, in this repository only"
 run git config user.email "student@university.ac.za"
 run git config user.email
 assert_eq "$(git config user.email)" "student@university.ac.za" "inside the repository: the local value wins"
-cd "$SANDBOX"
+cd "$SANDBOX" || exit 1
 run git config user.email
 assert_eq "$(git config user.email)" "student@example.com" "outside it: the global value"
-cd "$SANDBOX/website"
+cd "$SANDBOX/website" || exit 1
 
 step "Where does each setting come from?"
 run "git config --list --show-origin | grep -E 'user\.(name|email)'"
